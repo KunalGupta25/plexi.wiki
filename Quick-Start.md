@@ -60,5 +60,5 @@ Replace `[topic name]` with your actual topic.
 ## Next Pages
 
 - [Getting Started with Material hub](Getting-Started-with-Material-Hub)
-- [Getting Started with Plexi AI](Getting-Started-with-Plexi AI)
+- [Getting Started with Plexi AI](Getting-Started-with-Plexi-AI)
 - [Adding Study Materials](Adding-Study-Materials)
