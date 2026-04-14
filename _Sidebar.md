@@ -1,7 +1,7 @@
 ﻿# Plexi Guide
 
 * [Home](Home)
-* [Student Quick Start](Student-Quick-Start)
+* [Student Quick Start](Quick-Start)
 * [Setup Your AI](Setup-Your-AI)
 * [Using the Material Hub](Using-the-Material-Hub)
 * [Using the AI Assistant](Using-the-AI-Assistant)
