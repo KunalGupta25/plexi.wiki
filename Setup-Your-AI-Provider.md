@@ -3,11 +3,7 @@ Plexi's Chat feature needs an AI provider to answer your questions.
 
 An **API key** is like a private password that lets Plexi use an AI model from your account. You only need to set it up once on a device.
 
-## Do I Need This?
-
-You need an API key only for **Chat**.
-
-You do not need an API key to browse files in **Materials**.
+You need an API key if you want to use Plexi AI capabilities
 
 ## Recommended Option
 
@@ -35,24 +31,60 @@ Provider limits and prices can change, so check the provider's own website befor
 2. Sign in with your Google account.
 3. Click **Create API key** or **Get API key**.
 4. Copy the key.
-5. Keep it private. Do not post it in GitHub Issues, WhatsApp groups, screenshots, or public chats.
+
+## Get a Groq API Key
+
+1. Open https://console.groq.com/keys
+2. Sign in with your Google account.
+3. Click **Create API key** or **Get API key**.
+4. Add a Expiration Time.
+5. Copy the key.
+
+## Get a OpenRouter API Key
+
+1. Open https://openrouter.ai/workspaces/default/keys
+2. Sign in with your Google account.
+3. Click **Create API key** or **Get API key**.
+4. Add a Expiration Time.
+5. Copy the key.
+
+## Get a Mistral API Key
+
+1. Open https://console.mistral.ai/home
+2. Sign in with your Google account.
+3. From left sidebar select **API Keys**.
+4. Click **Add a new key**.
+5. Add a Expiration Time.
+6. Copy the key.
+
+## Get a OpenAI API Key
+
+1. Open https://platform.openai.com/api-keys
+2. Sign in with your Google account.
+3. Click **Create new secret key**.
+4. set permission to **All**.
+5. Copy the key.
+
+## Get a Anthropic API Key
+
+1. Open https://platform.claude.com/settings/keys
+2. Sign in with your Google account.
+3. Click **Create key**.
+4. Copy the key.
+
+> Note: Keep it private. Do not post it in GitHub Issues, WhatsApp groups, screenshots, or public chats.
 
 ## Add the Key in Plexi
 
 1. Open Plexi: https://plexi.cosmeta.tech
 2. Click the **Settings** icon.
-3. Select your provider. For most students, choose **Gemini (Google)**.
-4. Select a model.
+3. Select your provider (e.g.: Google, OpenAI, etc).
+4. Select a model(Use the default model unless you already know which one you want). 
 5. Paste your API key.
 6. Keep **Remember on this device** enabled if this is your own laptop or phone.
 7. Click **Save Settings**.
 
-For Gemini, start with:
 
-- `gemini-2.5-flash`
-- `gemini-2.0-flash`
-
-Use the default model unless you already know which one you want.
 
 ## What "Remember on This Device" Means
 
