@@ -1,4 +1,3 @@
-﻿# Using the Material Hub
 
 The Material Hub is where you browse study files.
 
@@ -38,7 +37,6 @@ Plexi supports previews for common file types:
 
 - PDF
 - PPT and PPTX
-- DOC and DOCX
 - Images
 - Text files
 
