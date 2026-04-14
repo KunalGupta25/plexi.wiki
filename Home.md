@@ -1,79 +1,69 @@
-# Welcome to Plexi! 🌟
+﻿# Plexi Guide
 
-Hey there, student! 👋
+Welcome to the Plexi guide.
 
-**Plexi is your smart study hub.**
+Plexi is a smart study hub for Computer Science college students. It keeps study materials in one place and gives you an AI assistant that answers Grounded to those materials.
 
-Think of it like having a tutor who has read ALL your course materials at once.
+Use this guide if you want to:
 
----
+- Find notes, PPTs, PDFs, syllabuses, assignments, Question Bank or question papers.
+- Ask an AI questions about a selected semester and subject.
+- Contribute by adding missing study materials for other students.
+- Understand what Plexi does with your API key and uploaded files.
 
-## What Does Plexi Do? 🤔
+## What Plexi Is
 
-🎯 **Chat with Your Notes** - Ask questions, get answers from your actual textbooks
+Plexi has two student-facing parts:
 
-📚 **Browse Materials** - Find all PDFs, slides, question papers in one place
+| Area | What it is for |
+| --- | --- |
+| Materials | Browse and preview study files by semester, subject, and material type. |
+| Chat | Ask questions and get answers based on the selected subject's materials. |
 
-⏱️ **Save Hours** - No more scrolling through 500 pages to find one answer
+Behind the scenes, Plexi uses a separate material repository called `plexi-materials`. That repository stores the material list and the AI search index.
 
-🤖 **AI-Powered** - The AI reads your materials and answers based only on them
+--
 
----
+## Getting Started
+- [Quick Start Guide](Student-Quick-Start)
+- [Setup Plexi AI](Setup-Your-AI)
+- [Using the Material Hub](Using-the-Material-Hub)
+- [Using the AI Assistant](Using-the-AI-Assistant)
+- [Using the PlexiGPT](Using-the-PlexiGPT)
+- [Setup Plexi MCP with Claude](Setup-Plexi-MCP-with-Claude)
 
-## The Three Main Areas 📱
+--
 
-### 1. The Hub (Material Library)
-Browse and preview your study materials:
-- Select your semester
-- Pick your subject
-- Choose the type (Notes, PPTs, Question Papers, etc.)
-- Click any file to preview it right in the app
-- Download what you need
+## How Plexi Is Organized
 
-![Screenshot: Plexi Hub - Browse materials by semester, subject, and type](../images/hub-screenshot.png)
+The project is split into two main repositories:
 
-### 2. The Assistant (AI Chat)
-Your smart study buddy:
-- First, pick what you're studying (semester + subject)
-- Ask any question about that subject
-- The AI searches your materials and gives grounded answers
-- It cites which file the answer came from
+| Repository | Purpose |
+| --- | --- |
+| `plexi-remake` | Main web app that user Interact With |
+| `plexi-materials` | Study material catalog, GitHub upload workflow, and AI index. |
 
-![Screenshot: Plexi Assistant - Chat with your course materials](../images/assistant-screenshot.png)
+### Plexi Architecture:
 
-### 3. The Digital Dropbox (Contributing)
-Share your materials with everyone:
-- Upload your notes, slides, papers
-- They go into the shared library
-- Everyone can access them
+| Layer | What it does |
+| --- | --- |
+| React web app | The student interface: home page, materials browser, chat, settings. |
+| Cloudflare Worker | The API gateway. It handles caching, rate limits, file proxying, and AI provider calls. |
+| FastAPI backend | The RAG backend. It loads the material index and retrieves relevant chunks. |
 
----
+You do not need to understand these layers to use Plexi. They are listed here only so contributors know where each part lives.
 
-## How the AI Works 🧠
+--
 
-Here's the magic flow:
+## Important Notes
 
-```
-You ask a question
-       ↓
-Plexi searches your selected subject's materials
-       ↓
-Finds the most relevant pages (this is called RAG)
-       ↓
-Sends your question + the material excerpts to the AI
-       ↓
-AI answers based ONLY on the provided materials
-```
+- Plexi does not include its own paid AI account. For Chat, you bring your own API key from a supported provider.
+- Your API key is stored in your browser if you choose **Remember on this device**.
+- Study materials are added through GitHub Issues in `plexi-materials`. Do not directly commit material files.
+- The AI is helpful, but you should still verify important answers with the original files.
 
-**Important:** The AI cannot make up information. It must use your course materials!
+--
 
----
+## Need Help?
 
-## Ready to Start? 🚀
-
-1. First, go to [Setup Your AI](Setup-Your-AI) to power up your smart buddy
-2. Then explore the Hub or start chatting in the Assistant
-
----
-
-*Made with ❤️ for students, by a student*
+Use [Help and Ideas](Help-and-Ideas) if something breaks, report Bugs,Contribute materials, or you have an idea for improving Plexi.

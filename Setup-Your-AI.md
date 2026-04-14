@@ -1,108 +1,86 @@
-# Setup Your AI 🧠
+﻿
+Plexi's Chat feature needs an AI provider to answer your questions.
 
-Your AI tutor needs a "battery" to work. 
+An **API key** is like a private password that lets Plexi use an AI model from your account. You only need to set it up once on a device.
 
-This battery is called an **API key** - think of it like a membership card that grants access to smart AI features.
+## Do I Need This?
 
----
+You need an API key only for **Chat**.
 
-## Why Do I Need a Key? 🤔
+You do not need an API key to browse files in **Materials**.
 
-Plexi doesn't have its own AI. Instead, it connects to external AI providers (like Google, OpenAI, etc.) using YOUR key.
+## Recommended Option
 
-**Benefits:**
-- You control which AI model powers your study buddy
-- Some providers offer FREE access
-- Your data stays between you and the AI provider
+Start with **Gemini (Google)** because it is simple to set up and usually has a free tier.
 
----
+You can also use OpenRouter, Groq, Mistral, Anthropic, or OpenAI if you already have an account with them.
 
-## Supported AI Providers 🤖
+## Supported Providers
 
-| Provider | Free? | How to Get Key |
-|----------|------|--------------|
-| **Gemini (Google)** | ✅ Yes (with limits) | aistudio.google.com/app/apikey |
-| **OpenRouter** | ✅ Many free models | openrouter.ai/keys |
-| **Groq** | ⚡ Fast, has free tier | console.groq.com/keys |
-| **Mistral** | ❌ Paid | console.mistral.ai/api-keys |
-| **Anthropic (Claude)** | ❌ Paid | console.anthropic.com/settings/keys |
-| **OpenAI (GPT)** | ❌ Paid | platform.openai.com/api-keys |
+| Provider in Plexi | Good for | Key page |
+| --- | --- | --- |
+| Gemini (Google) | Most students, free starting option | https://aistudio.google.com/app/apikey |
+| OpenRouter (Free) | Trying free community models | https://openrouter.ai/keys |
+| Groq | Fast responses, free tier availability may vary | https://console.groq.com/keys |
+| Mistral | Paid or limited account use | https://console.mistral.ai/api-keys/ |
+| Anthropic | Claude models | https://console.anthropic.com/settings/keys |
+| OpenAI | GPT models | https://platform.openai.com/api-keys |
 
-**Our Recommendation:** Start with **Gemini** or **OpenRouter** - both have free options!
+Provider limits and prices can change, so check the provider's own website before adding billing details.
 
----
 
-## Step-by-Step: Get Your Free Gemini Key 🗝️
+## Get a Gemini API Key
 
-### Step 1: Go to Google AI Studio
-Visit: https://aistudio.google.com/app/apikey
+1. Open https://aistudio.google.com/app/apikey
+2. Sign in with your Google account.
+3. Click **Create API key** or **Get API key**.
+4. Copy the key.
+5. Keep it private. Do not post it in GitHub Issues, WhatsApp groups, screenshots, or public chats.
 
-### Step 2: Sign In
-If prompted, sign in with your Google account.
+## Add the Key in Plexi
 
-### Step 3: Create API Key
-- Look for "Get API Key" button
-- Click it
-- Copy the key (it looks like a long string of letters and numbers)
+1. Open Plexi: https://plexi.cosmeta.tech
+2. Click the **Settings** icon.
+3. Select your provider. For most students, choose **Gemini (Google)**.
+4. Select a model.
+5. Paste your API key.
+6. Keep **Remember on this device** enabled if this is your own laptop or phone.
+7. Click **Save Settings**.
 
-**🎉 Save this key somewhere safe!**
+For Gemini, start with:
 
-![Screenshot: Google AI Studio API Key page](../images/gemini-api-key-page.png)
+- `gemini-2.5-flash`
+- `gemini-2.0-flash`
 
----
+Use the default model unless you already know which one you want.
 
-## Step-by-Step: Add Key to Plexi 🔧
+## What "Remember on This Device" Means
 
-### Step 1: Open Plexi
-Go to: https://plexi.cosmeta.tech
+If enabled, Plexi saves your provider, model, and API key in your browser's local storage.
 
-### Step 2: Find Settings
-Look for the Settings icon (⚙️) - it's usually in the top right corner.
+This means:
 
-![Screenshot: Plexi Settings icon location](../images/plexi-settings-icon.png)
+- You do not need to paste the key every time.
+- The key stays on that browser and device.
+- If you clear browser data, use another browser, or switch devices, you may need to add it again.
 
-### Step 3: Select Your Provider
-Choose "Gemini (Google)" from the dropdown.
+If you are on a shared college lab computer, turn this option off or clear settings after use.
 
-![Screenshot: Provider dropdown selection](../images/provider-dropdown.png)
+## Common Errors
 
-### Step 4: Paste Your Key
-Paste your API key into the API Key field.
+| Error | What it usually means | What to try |
+| --- | --- | --- |
+| Invalid API key | The key is wrong, incomplete, expired, or for a different provider. | Copy the full key again and confirm the selected provider. |
+| Rate limit exceeded | Too many requests were sent in a short time. | Wait a minute and try again. |
+| Quota exceeded | Your provider's free or paid limit is over. | Wait for reset, switch provider, or check your provider account. |
+| Payload too large | The selected model cannot handle the amount of material context. | Ask a more specific question or use a larger-context model. |
+| Failed to reach provider | The AI provider may be down or blocked by network settings. | Try again later or switch provider. |
 
-![Screenshot: API Key input field](../images/api-key-input.png)
+## Safety Rules
 
-### Step 5: Choose a Model
-Select a model. For free usage, use:
-- `gemini-2.5-flash` (recommended, fast + smart)
-- `gemini-2.0-flash` (simplest free option)
+- Never share your API key publicly.
+- Do not upload screenshots that show your key.
+- Do not paste your key into GitHub Issues when asking for help.
+- If you accidentally shared a key, delete it from the provider dashboard and create a new one.
 
-![Screenshot: Model selection dropdown](../images/model-selection.png)
-
-### Step 6: Save
-Click Save. You're all set! 🎉
-
----
-
-## Important Tips ⚠️
-
-🔒 **Keep it private** - Never share your key publicly
-
-💰 **Free limits** - Gemini gives you plenty free, but if you run out, you can switch to OpenRouter which has many free models
-
-📱 **Key stays on YOUR device** - Plexi stores your key in your browser (localStorage), never on our servers
-
-❓ **Problems?** Check the [Help & Ideas](Help-and-Ideas) page
-
----
-
-## Troubleshooting 🤔
-
-**"Invalid API key" error?**
-- Double-check you copied the full key
-- Make sure no extra spaces at the end
-
-**"Quota exceeded" error?**
-- You've hit the free limit
-- Switch to a different provider or wait until tomorrow
-
-**Need help?** Open an issue on the [Help & Ideas](Help-and-Ideas) page
+Next: [Using the AI Assistant](Using-the-AI-Assistant)

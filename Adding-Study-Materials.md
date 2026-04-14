@@ -1,130 +1,86 @@
-# Adding Study Materials 📤
+﻿Plexi becomes more useful when students share good study materials.
 
-Want to share your notes with everyone?
+Materials are added through the `plexi-materials` GitHub repository. You do not need to write code. You only need a GitHub account and the file you want to share.
 
-Here's how to add materials to Plexi's shared library!
+## What You Can Add
 
----
+Good uploads include:
 
-## What is the Library? 📚
-
-Plexi stores all materials in a "Digital Dropbox" - a shared folder (repository) on GitHub.
-
-**Why GitHub?**
-- Free storage for everyone
-- Version control (tracks changes)
-- Easy for anyone to contribute
-
-All uploaded materials get:
-1. Uploaded to GitHub Releases (downloadable files)
-2. Added to the manifest (the materials list)
-3. Processed into the AI index (so the AI can search them!)
-
----
-
-## What Can You Upload? 📄
-
-✅ **Accepted:**
-- PDF files (notes, slides, papers)
-- PowerPoints (.ppt, .pptx)
-- Word files (.doc, .docx)
+- Lecture notes
+- PDFs
+- PPT or PPTX slides (in PDF format)
+- Syllabus files 
 - Question papers
-- Syllabuses
-- Assignments
+- Question banks
+- Assignments or lab sheets
 
-❌ **Not Accepted:**
-- Copyrighted paid materials
-- Anything not related to your course
+Do not upload:
 
----
+- Paid or copyrighted books unless you have permission.
+- Personal information, private student data, or answer sheets with names/roll numbers.
+- Files unrelated to the course.
+- Duplicate files already available in Plexi.
 
-## Step-by-Step: Upload Materials 🚀
+NOTE: All the files should be in PDF Format
 
-### Step 1: Go to the Upload Form
-Visit: https://github.com/KunalGupta25/plexi-materials/issues/new?template=upload-material.yml
+## Before You Upload
 
-*(Or go to plexi-materials repo → Issues → New Issue → "Upload Study Material")*
+1. Open Plexi Materials.
+2. Select the semester and subject.
+3. Check whether the file is already present.
+4. Rename your file clearly if needed. if possible add Unit number, Chapter name, Subject Name, etc
 
-![Screenshot: GitHub Issues page with "Upload Study Material" template](../images/upload-issue-start.png)
+Good file names:
 
-### Step 2: Fill the Form
+- `Unit-1-OSI-Model.pdf`
+- `Compiler-Design-Syllabus.pdf`
+- `DBMS-Question-Bank-2025.pdf`
 
-You'll answer:
+Avoid file names like:
+- `unit-1.pdf`
+- `New Doc.pdf`
+- `finalfinal.pdf`
+- `WhatsApp Document 12345.pdf`
 
-| Field | What to Write |
-|-------|---------------|
-| **Semester** | Select: "Semester 1", "Semester 2", etc. |
-| **Subject** | Select your subject from the list |
-| **Material Type** | Notes, PDFs, PPTs, Question Papers, etc. |
-| **File** | Drag & drop your file here |
-| **Additional Notes** | (Optional) Chapter number, topic, etc. |
+## Upload Steps
 
-![Screenshot: Filled upload form example](../images/upload-form-filled.png)
+1. Open the upload form:
+   https://github.com/KunalGupta25/plexi-materials/issues/new?template=upload-material.yml
+2. Choose the correct **Semester**.
+3. Choose the correct **Subject**.
+4. Choose the **Material Type**.
+5. Drag and drop your file into the **File** box.
+6. Add a short note if useful, such as chapter number, unit number, or topic.
+7. Click **Submit new issue**.
 
-### Step 3: Submit
-Click "Submit new issue."
+GitHub attachments are usually limited to 25 MB per file. If your file is too large, compress it or ask for help in an issue.
 
-![Screenshot: Submit button location](../images/submit-issue-button.png)
+8. After that your files will be verified by the Maintainer and added to plexi.
 
----
 
-## What Happens Next? 🔄
+## Why Approval Is Needed
 
-Here's the magic process:
+Approval prevents:
 
-```
-Your Issue Submitted
-       ↓
-Maintainer Reviews (checks it's appropriate)
-       ↓
-"approved" Label Added
-       ↓
-Automation Runs:
-  1. process_upload.py → Uploads file to GitHub Release
-  2. Updates manifest.json (adds to materials list)
-  3. build_index.py → 
-     - Downloads file
-     - Extracts text (with OCR for scanned pages)
-     - Converts PowerPoints/Word to PDF
-     - Builds AI search index
-  4. Commits changes to repo
-       ↓
-File Available in Plexi! 🎉
-```
+- Wrong subject or semester entries.
+- Duplicate uploads.
+- Copyright problems.
+- Broken or unreadable files.
+- Spam.
 
-**Time:** This usually takes 5-15 minutes after the label is added.
+This keeps the shared library useful for everyone.
 
----
 
-## Understanding the Index 🧠
+## If Your Upload Fails
 
-When you upload a file, Plexi:
+Check the issue comments first. The automation usually posts the reason.
 
-1. **Extracts text** - Reads all the text from your PDF/slides
-2. **Runs OCR** - For scanned images, reads the text from pictures
-3. **Labels it** - Tags with semester + subject + type
-4. **Adds to search index** - Now the AI can find answers in your material!
+Common causes:
 
-This is called **RAG** (Retrieval-Augmented Generation).
+- No file was attached.
+- The file is too large.
+- The file format is unsupported.
+- The selected subject does not match the semester.
+- The workflow failed while reading the file.
 
----
-
-## Tips 📎
-
-📏 **File naming** - Use clear names like "Unit-1-Notes.pdf"
-
-📑 **One file per topic** - Better to upload multiple small files than one big one
-
-📝 **Check existing** - Search the Hub first to see what's already there
-
----
-
-## Need Help? 🛟
-
-Questions? Issues?
-- Check existing issues: https://github.com/KunalGupta25/plexi-materials/issues
-- Open new issue: https://github.com/KunalGupta25/plexi-materials/issues/new
-
----
-
-*Thanks for contributing! Every upload helps fellow students 📚*
+If you are not sure what happened, comment on the same issue and ask for help.

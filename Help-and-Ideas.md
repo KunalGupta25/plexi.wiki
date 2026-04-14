@@ -1,159 +1,113 @@
-# Help & Ideas 🛟
+﻿# Help and Ideas
 
-Something not working? Have a great idea?
+Use this page when something is not working, a material is missing, or you have an idea for Plexi.
 
-Here's how to get help!
+## Where to Ask
 
----
+| Need | Where to go |
+| --- | --- |
+| Add study material | `plexi-materials` upload form: https://github.com/KunalGupta25/plexi-materials/issues/new?template=upload-material.yml |
+| Report an app bug | Plexi app issues: https://github.com/KunalGupta25/plexi/issues/new |
+| Ask about an upload | Comment on your `plexi-materials` issue. |
+| Suggest a feature | Plexi app issues: https://github.com/KunalGupta25/plexi/issues/new |
 
-## Two Types of Requests 💡
+## Before Posting
 
-| Type | When to Use |
-|------|------------|
-| 🐛 **Bug Report** | Something crashes, shows error, acts weird |
-| 💡 **Feature Idea** | You wish Plexi could do something new |
+Please check:
 
----
+- Did you refresh the page?
+- Did you choose the correct semester and subject?
+- Did you set up your API key if using Chat?
+- Is the same bug or idea already posted in GitHub Issues?
+- Can you explain the problem in steps?
 
-## How to Report a Problem 🐛
+Clear reports are easier to fix.
 
-### Step 1: Go to Issues
-Visit: https://github.com/KunalGupta25/plexi/issues/new
+## Bug Report Template
 
-*(Or go to plexi repo → Issues → New Issue)*
+Copy this into a GitHub issue:
 
-![Screenshot: GitHub Issues page for Plexi repo](../images/plexi-issues-page.png)
+```md
+## What went wrong?
 
-### Step 2: Use This Template
+Describe the problem in simple words.
 
-Copy and paste this template:
+## What did you expect?
 
----
+Describe what should have happened.
 
-**Bug Report**
+## Steps to repeat
 
-**What's wrong?**
-[Describe what happened - be specific!]
+1. I opened...
+2. I clicked...
+3. I selected...
+4. I saw...
 
-Example: The chat shows "API key invalid" even though I just copied it correctly.
+## Screenshot
 
-**What did you expect to happen?**
-[Describe what should have happened]
+Attach a screenshot if possible. Do not include your API key.
 
-Example: I expected to start chatting with Plexi.
+## Device
 
-**What were you doing?**
-[Step-by-step of what you were doing]
+- Device: phone / tablet / laptop / desktop
+- Browser: Chrome / Edge / Firefox / Safari / other
+- Operating system: Windows / Android / iOS / macOS / Linux
+```
 
-1. I opened Plexi
-2. I went to Settings
-3. I pasted my Gemini API key
-4. I clicked Save
-5. I went to Assistant and typed "Hello"
+## Feature Idea Template
 
-**Screenshot (optional):**
-[Attach a picture if you can - click "Attach files" below]
+Copy this into a GitHub issue:
 
-![Screenshot: How to attach files to an issue](../images/attach-files-issue.png)
+```md
+## My idea
 
----
+Describe the feature you want.
 
-**Browser Info:**
-- Browser: [Chrome / Firefox / Safari / Edge]
-- Version: [Find in browser settings]
+## Why it helps students
 
-**Device Info:**
-- Phone / Tablet / Computer
-- Operating System: [Windows / Mac / Android / iOS]
+Explain the study problem it solves.
 
----
+## Simple first version
 
-### Step 3: Submit
-Click "Submit new issue."
+Describe the smallest useful version of the idea.
+```
 
-![Screenshot: Submit bug report button](../images/submit-bug-button.png)
+## Common Problems
 
----
+| Problem | Try this first |
+| --- | --- |
+| Materials page is empty | Pick semester, then subject, then material type. |
+| File preview does not open | Try another file or download the file from the source link if available. |
+| Chat asks for API key | Follow [Setup Your AI](Setup-Your-AI). |
+| AI answer is too general | Ask a more specific question and confirm the selected subject. |
+| AI says it could not find the answer | The topic may not be indexed yet or may not exist in the uploaded materials. |
+| Upload did not appear | Wait for maintainer approval and workflow completion. |
 
-## How to Suggest an Idea 💡
+## How to Ask Better Study Questions
 
-### Step 1: Go to Issues
-Visit: https://github.com/KunalGupta25/plexi/issues/new
+Good questions:
 
-### Step 2: Use This Template
+- "Explain process synchronization from Operating System in simple points."
+- "Summarize Unit 2 from Computer Network."
+- "Give me 10 viva questions from the uploaded DBMS notes."
+- "What is the difference between top-down and bottom-up parsing?"
 
-Copy and paste:
+Weak questions:
 
----
+- "Explain everything."
+- "Important?"
+- "Give answer."
 
-**Feature Idea**
+If you are not sure what to ask, mention the unit or topic name.
 
-**My Idea:**
-[Describe what you want]
+## Privacy Reminder
 
-Example: I want to be able to export my chat as a PDF.
+Never post:
 
-**Why would this help?**
-[Explain how it helps students]
+- API keys
+- Passwords
+- Private phone numbers or emails
+- Student IDs in screenshots
+- Paid copyrighted material
 
-Example: So I can save the AI's answers for exam revision.
-
-**What's the simplest version?**
-[Keep it minimal]
-
-Example: Just a "Export" button that downloads the conversation.
-
----
-
-### Step 3: Submit
-Click "Submit new issue."
-
----
-
-## Before You Post 🔍
-
-**Check existing issues first!**
-- Your idea or bug might already be reported
-- Use the search bar on the Issues page
-
-![Screenshot: Search bar on GitHub Issues](../images/issues-search-bar.png)
-
-- Sort by "Newest" to see recent posts
-
-![Screenshot: Sort options dropdown](../images/sort-issues.png)
-
-**Be specific!**
-- The more details you provide, the faster we can help
-- Include steps to reproduce bugs
-
----
-
-## Quick Help Options 💬
-
-| Need | Where to Look |
-|------|---------------|
-| How to setup AI | [Setup Your AI](Setup-Your-AI) |
-| How to upload materials | [Adding Study Materials](Adding-Study-Materials) |
-| Common errors | Issues with "FAQ" or "error" label |
-| Feature requests | Issues with "enhancement" label |
-
----
-
-## Response Times ⏱️
-
-- **Bugs**: We try to respond within 24-48 hours
-- **Ideas**: We review periodically - your idea might inspire future features!
-- **Questions**: Community may answer faster than maintainers
-
----
-
-## Need Help Fast? 🆘
-
-For urgent issues or questions:
-- Comment on existing related issues
-- Check if someone had the same problem (use search)
-- Be polite and patient - we're all students here!
-
----
-
-*We're here to help! Don't hesitate to reach out 🙌*
+If you accidentally share sensitive information, delete it and rotate the affected key or password.
