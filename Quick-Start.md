@@ -8,7 +8,7 @@
 5. Select a material type, such as PDFs, PPTs, Notes, or Question Papers.
 6. Click a file to preview it.
 
-Read [Using-the-Material-hub](Using-the-Material-Hub) for Detailed Guide
+Read [Getting Started with Material hub](Getting-Started-with-Material-Hub) for Detailed Guide
 
 ## If You Want to Use Chat (Plexi AI)
 
@@ -22,7 +22,7 @@ Read [Using-the-Material-hub](Using-the-Material-Hub) for Detailed Guide
 
 Read [Setup Your AI](Setup-Your-AI) if you do not know how to get an API key or you want Detailed Guide.
 
-## A Usecase Example for Plexi AI
+## A Use case for Plexi AI
 
 Suppose you are studying **Semester 6 > Compiler Design**.
 
@@ -59,6 +59,6 @@ Replace `[topic name]` with your actual topic.
 
 ## Next Pages
 
-- [Using the Material Hub](Using-the-Material-Hub)
-- [Using the AI Assistant](Using-the-AI-Assistant)
+- [Getting Started with Material hub](Getting-Started-with-Material-Hub)
+- [Getting Started with Plexi AI](Getting-Started-with-Plexi AI)
 - [Adding Study Materials](Adding-Study-Materials)
